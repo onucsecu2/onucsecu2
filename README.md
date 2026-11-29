@@ -13,7 +13,7 @@ I build software, explore system architecture, and develop independent products.
 |---|---|---|
 | **Chobigen** | AI product ecosystem: event-driven microservices, distributed inference, batch processing, payment integration, workflow automation & Android app (in development) · Go, Python, AWS / AI・決済・モバイル開発 | ![Active](assets/active.svg) |
 | **NIMO** | Automated multimedia pipelines, learning platform · Django, React, MongoDB, Remotion | ![Active](assets/active.svg) |
-| **Tsumiki** | Graph-based learning, offline-first applications · TypeScript, Capacitor | ![Active](assets/active.svg) |
+| **Tsumiki** · [Instagram](https://www.instagram.com/tsumiki.kanji/) | Graph-based learning, offline-first applications · TypeScript, Capacitor | ![Active](assets/active.svg) |
 | **BD-Connecti** | Social media talent discovery & creator management / クリエイター発掘・管理 · ████████ | ![Active](assets/active.svg) |
 | **████████████** | Collaborative social commerce business suite / 共同開発によるソーシャルコマース業務基盤 · ████████ | ![Active](assets/active.svg) |
 | **████████████** | Technology initiative / 技術関連事業 | ![Active](assets/active.svg) |
