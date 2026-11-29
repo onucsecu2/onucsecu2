@@ -1,21 +1,23 @@
-# Software engineering
+# From answer sheets to AI systems
 
-I build AI services and learning tools. Before generative AI became widely available, I built an Android app to read my students’ answer sheets and automated translation work for research datasets.
+**@onucsecu2** · Software engineer building independent products
 
-## What I’m building
+When I was tutoring, I wanted my phone to read my students’ answer sheets. I built an Android app with OpenCV to do it. That was before generative AI became an everyday tool. These days I’m still building for learners, and I also design the backend systems that run AI workloads. [mobileOMR on GitHub](https://github.com/onucsecu2/mobileOMR)
 
-- **Chobigen** uses event-driven services in Go and Python on AWS to run AI inference and process batch jobs.
-- **NIMO** is a learning platform where I’m automating the production of multimedia lessons.
-- **Tsumiki** is an offline-first kanji learning app that uses a graph to represent relationships between kanji.
-- **BD-Connecti** helps teams discover and manage social media creators.
-- **Private projects** include a social commerce toolkit I’m building with collaborators and another technology initiative.
-- **Technology advisory** — I advise a technology initiative in Bangladesh.
+## On my workbench
 
-I’m also experimenting with self-hosted AI inference and AI-assisted development. Some of that work is in private repositories.
+- **Chobigen** — I build the Go and Python services that coordinate AI inference and batch jobs on AWS.
+- **NIMO** — I’m automating multimedia lesson production so that creating the materials is part of the learning platform itself.
+- **Tsumiki** — I’m building an offline kanji app where learners can explore how characters connect. [Tsumiki on Instagram](https://www.instagram.com/tsumiki.kanji/)
+- **BD-Connecti** — I’m building tools for teams to find and manage creators on social media.
 
-## Open-source contribution
+I also co-develop a private social commerce toolkit and advise a technology initiative in Bangladesh. Two experiments I’m pursuing privately are running AI models on my own infrastructure and using agents in my development workflow.
 
-I investigated a documentation discrepancy in electron-builder and submitted a correction. [Pull request #7362](https://github.com/electron-userland/electron-builder/pull/7362)
+## A few things I’ve done
+
+- **For research** — I wrote a tool to translate English CSV datasets into Bengali and trained models to classify heart sound recordings. [Translation tool](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) · [Heart sound research](https://github.com/onucsecu2/heart_sound_classification)
+- **For a programming contest** — I configured a private DNS service with BIND on Linux for the contest network. [DNS configuration](https://github.com/onucsecu2/bullshit)
+- **For open source** — I investigated a discrepancy in the electron-builder documentation and submitted a correction upstream. [electron-builder PR #7362](https://github.com/electron-userland/electron-builder/pull/7362)
 
 <details>
 <summary>Earlier projects and experiments</summary>
@@ -23,7 +25,7 @@ I investigated a documentation discrepancy in electron-builder and submitted a c
 - [mobileOMR](https://github.com/onucsecu2/mobileOMR) — Mobile optical mark recognition for my tutoring students · Android, OpenCV
 - [GoogleTranslatorSeleniumJava](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) — Automated English-to-Bengali CSV dataset translation · Java, Selenium
 - [heart_sound_classification](https://github.com/onucsecu2/heart_sound_classification) — Heart sound classification, feature extraction and model training
-- [tubecatcher](https://github.com/onucsecu2/tubecatcher) — Linux desktop application experiment with a GUI for video and playlist downloads and also supported Windows · Python, GTK
+- [tubecatcher](https://github.com/onucsecu2/tubecatcher) — Desktop app for downloading videos and playlists on Linux and Windows · Python, GTK
 - [GooglePhotosDownloaderJavaSelenium](https://github.com/onucsecu2/GooglePhotosDownloaderJavaSelenium) — Photo collection automation developed as a research by-product · Java, Selenium
 - [casette-player](https://github.com/onucsecu2/casette-player) — Desktop application experiment · Tauri
 - [bullshit](https://github.com/onucsecu2/bullshit) — Private DNS configuration for an internal programming contest · BIND, Linux
@@ -45,22 +47,26 @@ I investigated a documentation discrepancy in electron-builder and submitted a c
 
 ## 日本語
 
-AIサービスと学習ツールを開発しています。生成AIが広く普及する前から、個別指導で使うマークシートの読み取りや、研究用データセットの翻訳を自動化してきました。
+### マークシートの読み取りからAIシステムの開発へ
 
-### 現在の取り組み
+**@onucsecu2** · 個人でもプロダクトを開発しているソフトウェアエンジニアです。
 
-- **Chobigen** では、GoとPythonで開発したイベント駆動型のサービスをAWS上で動かし、AI推論やバッチ処理を行っています。
-- **NIMO** は学習プラットフォームです。動画などの教材を制作する工程の自動化に取り組んでいます。
-- **Tsumiki** はオフラインでも使える漢字学習アプリです。漢字同士のつながりをグラフで表現しています。
-- **BD-Connecti** では、SNSでのクリエイターの発掘と管理を支援しています。
-- **非公開プロジェクト** として、ソーシャルコマース向け業務ツールの共同開発や、別の技術事業に取り組んでいます。
-- **技術顧問** として、バングラデシュ国内の技術事業に助言しています。
+個別指導で教えていた頃、生徒のマークシートを手元のスマートフォンで読み取れたら便利だと思い、OpenCVでAndroidアプリを作りました。生成AIが身近になる前のことです。今も学ぶ人のためのツールを作りながら、AI推論を支えるバックエンドを設計しています。 [mobileOMRの開発リポジトリ](https://github.com/onucsecu2/mobileOMR)
 
-自分で管理する環境でのAI推論や、AIを活用した開発手法も試しています。こうした実験の一部は非公開リポジトリで進めています。
+### いま作っているもの
 
-### OSSへの貢献
+- **Chobigen** — AWS上でAI推論やバッチ処理を動かすため、複数のサービスをGoとPythonで開発しています。
+- **NIMO** — 動画などの教材を自動で制作する仕組みを、学習プラットフォームに組み込んでいます。
+- **Tsumiki** — 漢字同士のつながりをたどりながら学べる、オフライン対応のアプリを作っています。 [TsumikiのInstagram](https://www.instagram.com/tsumiki.kanji/)
+- **BD-Connecti** — SNSでクリエイターを探し、管理するチームのためのツールを開発しています。
 
-electron-builderのドキュメントの記述に食い違いを見つけ、調査して修正を提案しました。 [プルリクエスト #7362](https://github.com/electron-userland/electron-builder/pull/7362)
+ソーシャルコマース向け業務ツールの非公開での共同開発と、バングラデシュ国内での技術顧問も続けています。自分で管理する環境でAIモデルを動かすことや、日々の開発にAIエージェントを取り入れることも、非公開で試しています。
+
+### これまでに手がけたこと
+
+- **研究** — 英語のCSVデータセットをベンガル語に翻訳するツールを作りました。別の研究では、録音した心音から特徴量を抽出し、分類モデルを学習させました。 [翻訳ツール](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) · [心音分類の研究](https://github.com/onucsecu2/heart_sound_classification)
+- **プログラミング大会** — 大会内のネットワークで使うDNSサーバーを、LinuxとBINDで構築しました。 [DNSの設定](https://github.com/onucsecu2/bullshit)
+- **OSSへの貢献** — electron-builderのドキュメントにあった記述の食い違いを調べ、修正を提案しました。 [electron-builderのプルリクエスト #7362](https://github.com/electron-userland/electron-builder/pull/7362)
 
 <details>
 <summary>これまでのプロジェクトと技術検証</summary>
