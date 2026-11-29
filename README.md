@@ -31,6 +31,33 @@ I build software, explore system architecture, and develop independent products.
 | `heart_sound_classification` | Machine learning / 機械学習 | Research / 研究 |
 | ████████████ | ████████████████████ | ████████ |
 
+<details>
+<summary><b>Engineering archives / 過去の開発記録</b> — Personal tools, research & experiments</summary>
+
+Small tools built for practical needs, research and technical exploration.  
+身近な課題の解決、研究、技術検証のために開発したツール。
+
+| Repository | Purpose / 開発目的 |
+|---|---|
+| [tubecatcher](https://github.com/onucsecu2/tubecatcher) | Linux desktop application experiment with a GUI for video and playlist downloads; also supported Windows · Python, GTK / Linux・Windows向け動画取得GUIアプリ |
+| [mobileOMR](https://github.com/onucsecu2/mobileOMR) | Mobile optical mark recognition for my tutoring students · Android, OpenCV / 個別指導の生徒向けマークシート読み取りアプリ |
+| [GooglePhotosDownloaderJavaSelenium](https://github.com/onucsecu2/GooglePhotosDownloaderJavaSelenium) | Photo collection automation developed as a research by-product · Java, Selenium / 研究から派生した画像収集自動化ツール |
+| [GoogleTranslatorSeleniumJava](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) | Automated English-to-Bengali CSV dataset translation · Java, Selenium / データセット翻訳の自動化 |
+| [heart_sound_classification](https://github.com/onucsecu2/heart_sound_classification) | Heart sound classification, feature extraction and model training / 心音分類・特徴抽出・モデル学習の研究 |
+| [casette-player](https://github.com/onucsecu2/casette-player) | Desktop application experiment · Tauri / デスクトップアプリの技術検証 |
+| [TaskSceduler](https://github.com/onucsecu2/TaskSceduler) | Android task scheduling experiment / Androidタスク管理の技術検証 |
+| [bullshit](https://github.com/onucsecu2/bullshit) | Private DNS configuration for an internal programming contest · BIND, Linux / プログラミング大会向けDNS環境 |
+| [BullComp](https://github.com/onucsecu2/BullComp) | Small compiler experiment using lexical and syntax analysis / 字句・構文解析を用いた小規模コンパイラ |
+| [machineLearning](https://github.com/onucsecu2/machineLearning) | Classical ML algorithms and evaluation experiments / 機械学習アルゴリズム・評価手法の実験 |
+| [Networking_Lab](https://github.com/onucsecu2/Networking_Lab) | TCP client/server and file transfer experiments · Java / TCP通信・ファイル転送の技術検証 |
+| [Basic_Blog](https://github.com/onucsecu2/Basic_Blog) | Early Laravel web application experiment / Laravelによる初期Webアプリ開発 |
+| [gitblog](https://github.com/onucsecu2/gitblog) | Laravel-based web application exploration / LaravelによるWeb開発の検証 |
+| [CSE6XX](https://github.com/onucsecu2/CSE6XX) | Academic Android task scheduling prototype / 学習・研究用Androidタスク管理試作 |
+| [BullShitRemover](https://github.com/onucsecu2/BullShitRemover) | Browser extension experiment / ブラウザ拡張機能の技術検証 |
+| [spring-boot-app-practice](https://github.com/onucsecu2/spring-boot-app-practice) | Spring Boot application practice / Spring Bootの学習・実践 |
+
+</details>
+
 ### 03 / LESSONS FROM BUILDING — 開発から得た教訓
 
 Attempts to solve real-world problems taught me that engineering, leadership and timing matter equally.
