@@ -1,10 +1,10 @@
-# From answer sheets to AI systems
+# 🌱 From answer sheets to AI systems
 
 **@onucsecu2** · Software engineer building independent products
 
 When I was tutoring, I wanted my phone to read my students’ answer sheets. I built an Android app with OpenCV to do it. That was before generative AI became an everyday tool. These days I’m still building for learners, and I also design the backend systems that run AI workloads. [mobileOMR on GitHub](https://github.com/onucsecu2/mobileOMR)
 
-## On my workbench
+## 🛠️ On my workbench
 
 - **Chobigen** — I build the Go and Python services that coordinate AI inference and batch jobs on AWS.
 - **NIMO** — I’m automating multimedia lesson production so that creating the materials is part of the learning platform itself.
@@ -13,7 +13,7 @@ When I was tutoring, I wanted my phone to read my students’ answer sheets. I b
 
 I also co-develop a private social commerce toolkit and advise a technology initiative in Bangladesh. Two experiments I’m pursuing privately are running AI models on my own infrastructure and using agents in my development workflow.
 
-## A few things I’ve done
+## 💡 A few things I’ve done
 
 - **For research** — I wrote a tool to translate English CSV datasets into Bengali and trained models to classify heart sound recordings. [Translation tool](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) · [Heart sound research](https://github.com/onucsecu2/heart_sound_classification)
 - **For a programming contest** — I configured a private DNS service with BIND on Linux for the contest network. [DNS configuration](https://github.com/onucsecu2/bullshit)
@@ -47,13 +47,13 @@ I also co-develop a private social commerce toolkit and advise a technology init
 
 ## 日本語
 
-### マークシートの読み取りからAIシステムの開発へ
+### 🌱 マークシートの読み取りからAIシステムの開発へ
 
 **@onucsecu2** · 個人でもプロダクトを開発しているソフトウェアエンジニアです。
 
 個別指導で教えていた頃、生徒のマークシートを手元のスマートフォンで読み取れたら便利だと思い、OpenCVでAndroidアプリを作りました。生成AIが身近になる前のことです。今も学ぶ人のためのツールを作りながら、AI推論を支えるバックエンドを設計しています。 [mobileOMRの開発リポジトリ](https://github.com/onucsecu2/mobileOMR)
 
-### いま作っているもの
+### 🛠️ いま作っているもの
 
 - **Chobigen** — AWS上でAI推論やバッチ処理を動かすため、複数のサービスをGoとPythonで開発しています。
 - **NIMO** — 動画などの教材を自動で制作する仕組みを、学習プラットフォームに組み込んでいます。
@@ -62,7 +62,7 @@ I also co-develop a private social commerce toolkit and advise a technology init
 
 ソーシャルコマース向け業務ツールの非公開での共同開発と、バングラデシュ国内での技術顧問も続けています。自分で管理する環境でAIモデルを動かすことや、日々の開発にAIエージェントを取り入れることも、非公開で試しています。
 
-### これまでに手がけたこと
+### 💡 これまでに手がけたこと
 
 - **研究** — 英語のCSVデータセットをベンガル語に翻訳するツールを作りました。別の研究では、録音した心音から特徴量を抽出し、分類モデルを学習させました。 [翻訳ツール](https://github.com/onucsecu2/GoogleTranslatorSeleniumJava) · [心音分類の研究](https://github.com/onucsecu2/heart_sound_classification)
 - **プログラミング大会** — 大会内のネットワークで使うDNSサーバーを、LinuxとBINDで構築しました。 [DNSの設定](https://github.com/onucsecu2/bullshit)
